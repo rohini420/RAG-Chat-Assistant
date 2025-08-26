@@ -1,0 +1,9 @@
+openai==1.*
+chainlit==1.*
+pydantic>=2,<3
+pyyaml
+
+llama-index>=0.11.23,<0.12
+llama-index-llms-openai>=0.2.10,<0.3.0
+llama-index-readers-wikipedia>=0.2.0,<0.3.0
+
